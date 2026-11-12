@@ -1,0 +1,14 @@
+# generated output
+screen_results.csv
+*.csv
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# secrets / local config
+.env
+*.key
+*.pem
